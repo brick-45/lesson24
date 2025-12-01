@@ -140,3 +140,8 @@ footer > .container{
     background: linear-gradient(0deg,rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 75%, rgba(11, 6, 6, 1) 100%);
     
 }
+
+a{
+    color: white;
+    text-decoration: none;
+}
